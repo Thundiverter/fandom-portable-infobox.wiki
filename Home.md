@@ -1,1 +1,1 @@
-Welcome to the fandom-portable-infobox wiki!
+Различная информация по модульным инфобоксам FANDOM.
